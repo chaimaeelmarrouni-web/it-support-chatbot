@@ -1,0 +1,92 @@
+description,category,urgency,solution
+الطابعة لا تطبع,Imprimante,moyen,1. تحقق من توصيل كابل USB أو الشبكة 2. تأكد أن الطابعة مشغلة وفيها ورق وحبر 3. اجعلها الطابعة الافتراضية من لوحة التحكم 4. امسح قائمة الانتظار Print Queue 5. أعد تشغيل خدمة Print Spooler 6. أعد تثبيت تعريف الطابعة Driver
+الطابعة ماكتبغيش تطبع,Imprimante,moyen,1. تحقق من توصيل كابل USB أو الشبكة 2. تأكد أن الطابعة مشغلة وفيها ورق وحبر 3. اجعلها الطابعة الافتراضية من لوحة التحكم 4. امسح قائمة الانتظار Print Queue 5. أعد تشغيل خدمة Print Spooler 6. أعد تثبيت تعريف الطابعة Driver
+الطابعة تطبع ورق فارغ,Imprimante,moyen,1. تحقق من مستوى الحبر أو التونر 2. شغل تنظيف رأس الطباعة من إعدادات الطابعة 3. تأكد من نوع الورق المناسب 4. فحص الكارتريج وإعادة تركيبه
+الطابعة عالقة Paper Jam,Imprimante,élevé,1. أوقف الطابعة وافصلها 2. افتح الغطاء الأمامي والخلفي 3. اسحب الورق العالق ببطء في اتجاه خروج الورق 4. تأكد من عدم بقاء قطع ورق صغيرة 5. أعد تشغيل الطابعة
+حبر الطابعة خلص,Imprimante,moyen,1. استبدل الكارتريج الفارغ بواحد جديد 2. شغل محاذاة الرؤوس Alignment من الإعدادات 3. اطبع صفحة اختبار للتأكد
+الويفي مقطوع,Réseau,élevé,1. أعد تشغيل الراوتر بفصله 30 ثانية 2. تحقق من كابل الإنترنت WAN 3. جرب جهاز آخر للتأكد المشكل عام 4. شغل مستكشف أخطاء الشبكة 5. تأكد من إعدادات IP و DNS 6. تواصل مع مزود الخدمة ISP
+ماكاينش انترنت,Réseau,élevé,1. أعد تشغيل الراوتر بفصله 30 ثانية 2. تحقق من كابل الإنترنت WAN 3. جرب جهاز آخر للتأكد المشكل عام 4. شغل مستكشف أخطاء الشبكة 5. تأكد من إعدادات IP و DNS 6. تواصل مع مزود الخدمة ISP
+الشبكة بطيئة جدا,Réseau,moyen,1. أعد تشغيل الراوتر 2. قرب من الراوتر وتجنب الحواجز 3. افصل الأجهزة المتصلة الغير ضرورية 4. غير قناة الوايفاي Channel من إعدادات الراوتر 5. افحص وجود فيروسات تستهلك النت
+ماكنقدرش نتصل بالسيرفر,Réseau,critique,1. تأكد من كابل الشبكة LAN متصل 2. جرب ping على السيرفر من CMD 3. تأكد من إعدادات DNS و Gateway 4. راجع مسؤول الشبكة للتحقق من صلاحيات الدخول
+الكمبيوتر بطيء,Ordinateur,moyen,1. افتح Task Manager Ctrl+Shift+Esc 2. سكر البرامج المستهلكة للـ CPU و RAM 3. شغل Disk Cleanup 4. فحص فيروسات ببرنامج محدث 5. عطل البرامج اللي تشتغل مع الإقلاع 6. فكر في ترقية الرام SSD
+الكمبيوتر ثقيل,Ordinateur,moyen,1. افتح Task Manager Ctrl+Shift+Esc 2. سكر البرامج المستهلكة للـ CPU و RAM 3. شغل Disk Cleanup 4. فحص فيروسات ببرنامج محدث 5. عطل البرامج اللي تشتغل مع الإقلاع 6. فكر في ترقية الرام SSD
+ordinateur lente,Ordinateur,moyen,1. افتح Task Manager Ctrl+Shift+Esc 2. سكر البرامج المستهلكة للـ CPU و RAM 3. شغل Disk Cleanup 4. فحص فيروسات ببرنامج محدث 5. عطل البرامج اللي تشتغل مع الإقلاع 6. فكر في ترقية الرام SSD
+pc lent,Ordinateur,moyen,1. افتح Task Manager Ctrl+Shift+Esc 2. سكر البرامج المستهلكة للـ CPU و RAM 3. شغل Disk Cleanup 4. فحص فيروسات ببرنامج محدث 5. عطل البرامج اللي تشتغل مع الإقلاع 6. فكر في ترقية الرام SSD
+الشاشة زرقاء Blue Screen,Ordinateur,critique,1. صوري كود الخطأ Stop Code 2. أعد التشغيل في الوضع الآمن Safe Mode 3. رجع النظام لنقطة استعادة 4. حدث تعاريف كرت الشاشة والشيبست 5. افحص الرام ب MemTest86 6. إلا استمر المشكل فهو عطل مادي
+الكمبيوتر كيطفي بوحدو,Ordinateur,critique,1. تحقق من التهوية وتنظيف الغبار من المروحة 2. راقب حرارة المعالج ببرنامج HWMonitor 3. جرب باور سبلاي آخر 4. افحص الرام و كرت الشاشة 5. حدث البيوس BIOS
+ماكيبغيش يقلع,Ordinateur,critique,1. افصل كل USB خارجي وأعد التشغيل 2. دخول BIOS وتأكد من ترتيب الإقلاع Boot 3. استعمل قرص إصلاح الويندوز Startup Repair 4. افحص الهارد ديسك ب chkdsk 5. نسخ البيانات وإعادة تثبيت النظام
+ماعنديش صوت,Ordinateur,moyen,1. تأكد من مستوى الصوت وماشي Mute 2. جرب سماعات أخرى 3. حدث تعريف كرت الصوت Driver 4. اختار جهاز الإخراج الصحيح من الإعدادات 5. شغل مستكشف أخطاء الصوت
+الشاشة سوداء,Ordinateur,critique,1. تأكد من كابل الشاشة متصل مزيان 2. جرب شاشة أخرى أو منفذ HDMI آخر 3. اضغط Win+Ctrl+Shift+B لإعادة تشغيل كرت الشاشة 4. اختبر الرام و كرت الشاشة
+الماوس أو الكيبورد ماخدامش,Ordinateur,moyen,1. جرب منفذ USB آخر 2. أعد توصيل الجهاز 3. حدث تعاريف USB 4. جرب الجهاز على حاسوب آخر للتأكد 5. شغل مستكشف أخطاء الأجهزة
+القرص الصلب ممتلئ,Ordinateur,moyen,1. شغل Disk Cleanup وحذف الملفات المؤقتة 2. انقل الملفات الكبيرة لهارد خارجي 3. احذف البرامج الغير مستعملة 4. استعمل WinDirStat لمعرفة الملفات الضخمة
+ماكنقدرش ندخل للسيستيم,Logiciel,critique,1. تأكد من كلمة السر و CAPS LOCK مطفي 2. استعمل خيار نسيت كلمة السر 3. دخول الوضع الآمن وجربي حساب Admin 4. استعملي قرص استعادة النظام 5. نسخ الملفات وإعادة تثبيت الويندوز
+نسيت كلمة السر,Logiciel,moyen,1. استعمل خيار إعادة تعيين كلمة السر 2. دخول بحساب Microsoft لو كنت مسجلة به 3. استعملي قرص إعادة تعيين كلمة السر 4. كآخر حل إعادة تثبيت النظام مع الاحتفاظ بالملفات
+البرنامج كيخرج بوحدو,Logiciel,moyen,1. حدث البرنامج لآخر نسخة 2. شغله كمسؤول Run as Administrator 3. مسح ملفات Temp و Cache 4. عيد تثبيت البرنامج 5. تأكد أن جهازك يلبي المتطلبات
+البرنامج مايتثبتش,Logiciel,moyen,1. شغلي ملف التثبيت كمسؤول 2. عطلي الأنتيفيروس مؤقتا 3. تأكدي من مساحة كافية في القرص 4. حدث الويندوز 5. نزلي النسخة المتوافقة مع نظامك 32bit أو 64bit
+خطأ DLL مفقود,Logiciel,moyen,1. أعد تثبيت البرنامج 2. نزلي ملف DLL من موقع مايكروسوفت الرسمي 3. شغلي sfc /scannow من CMD 4. حدث Visual C++ Redistributable
+الويندوز تحديث عالق,Logiciel,moyen,1. أعد تشغيل الجهاز 2. شغل مستكشف أخطاء Windows Update 3. مسح ملفات التحديث من مجلد SoftwareDistribution 4. جرب التحديث يدويا من موقع مايكروسوفت
+ماكنقدرش نفتح ملف,Logiciel,moyen,1. تأكدي أن عندك البرنامج المناسب 2. جربي برنامج آخر مثل LibreOffice للملفات Office 3. افحصي الملف بفيروس 4. استعملي أداة إصلاح الملفات إن وجدت
+الفايروس مسح الملفات,Logiciel,critique,1. افصلي النت فورا 2. شغلي فحص كامل ببرنامج قوي مثل Malwarebytes 3. استعملي برنامج استعادة الملفات Recuva 4. غيري كل كلمات السر من جهاز آخر 5. فورمات كامل كآخر حل
+pc lent,Ordinateur,moyen,1. افتح Task Manager 2. سكر البرامج الثقيلة 3. Disk Cleanup 4. فحص فيروسات
+ordinateur bloque,Ordinateur,élevé,1. اضغط Ctrl+Alt+Del 2. سكر البرنامج المعلق 3. أعد تشغيل الجهاز 4. افحص الرام
+imprimante bloquée,Imprimante,élevé,1. أوقف الطابعة 2. اسحب الورق العالق 3. تأكد من عدم بقاء قصاصات 4. أعد التشغيل
+wifi ne marche pas,Réseau,élevé,1. أعد تشغيل الراوتر 2. تحقق من كابل WAN 3. جرب جهاز آخر 4. شغل مستكشف أخطاء الشبكة
+écran noir,Ordinateur,critique,1. تأكد من كابل الشاشة 2. جرب شاشة أخرى 3. Win+Ctrl+Shift+B 4. اختبر الرام
+pas de son,Ordinateur,moyen,1. تأكد مستوى الصوت 2. جرب سماعات أخرى 3. حدث تعريف الصوت 4. اختار جهاز الإخراج
+souris ne marche pas,Ordinateur,moyen,1. جرب USB آخر 2. أعد توصيل الماوس 3. حدث تعريف USB 4. جرب على حاسوب آخر
+clavier bloqué,Ordinateur,moyen,1. جرب USB آخر 2. أعد توصيل الكيبورد 3. اضغط Num Lock 4. شغل On-Screen Keyboard
+l imprimante ne fonctionne pas,Imprimante,moyen,1. تحقق كابل USB 2. تأكد من الورق والحبر 3. امسح Print Queue 4. أعد تشغيل Print Spooler 5. أعد تثبيت Driver
+imprimante ne marche pas,Imprimante,moyen,1. تحقق كابل USB 2. تأكد من الورق والحبر 3. امسح Print Queue 4. أعد تشغيل Print Spooler 5. أعد تثبيت Driver
+الطابعة لا تعمل,Imprimante,moyen,1. تحقق كابل USB 2. تأكد من الورق والحبر 3. امسح Print Queue 4. أعد تشغيل Print Spooler 5. أعد تثبيت Driver
+طابعة لا تطبع,Imprimante,moyen,1. تحقق كابل USB 2. تأكد من الورق والحبر 3. امسح Print Queue 4. أعد تشغيل Print Spooler 5. أعد تثبيت Driver
+الطابعة لا تطبع ورق,Imprimante,moyen,1. تحقق كابل USB 2. تأكد من الورق والحبر 3. امسح Print Queue 4. أعد تشغيل Print Spooler
+طابعة عالقة Paper Jam,Imprimante,élevé,1. أوقف الطابعة 2. اسحب الورق ببطء 3. تأكد من عدم بقاء قصاصات 4. أعد التشغيل
+printer imprimante encre,Imprimante,moyen,1. تحقق من مستوى الحبر 2. شغل تنظيف الرؤوس 3. استبدل الكارتريج الفارغ
+طابعة تطبع ورق فاضي,Imprimante,élevé,1. تحقق من الكارتريج 2. شغل تنظيف الرأس 3. تأكد من إعدادات الطباعة
+imprimante bourrage papier,Imprimante,élevé,1. افتح الباب الخلفي 2. أزل الورق العالق 3. تحقق من البكرات 4. أعد التشغيل
+الطابعة بطيئة جدا,Imprimante,moyen,1. قلل جودة الطباعة 2. تحقق من الرام 3. امسح الطابور 4. حدث Driver
+imprimante wifi ne se connecte pas,Imprimante,élevé,1. أعد تشغيل الراوتر والطابعة 2. تأكد من نفس الشبكة 3. أعد إضافة الطابعة
+الطابعة تصدر صوت غريب,Imprimante,moyen,1. أوقف الطابعة 2. تحقق من البكرات 3. نظف من الداخل 4. استدعي التقني
+طابعة لا تسحب الورق,Imprimante,moyen,1. نظف البكرات بقطعة قماش 2. رص الورق جيدا 3. تحقق من الحجم
+الكمبيوتر بطيء جدا,Ordinateur,moyen,1. Task Manager Ctrl+Shift+Esc 2. سكر البرامج الثقيلة 3. Disk Cleanup 4. فحص فيروسات 5. عطل برامج الإقلاع
+ordinateur pc lent,Ordinateur,moyen,1. Task Manager 2. سكر البرامج الثقيلة 3. Disk Cleanup 4. فحص فيروسات 5. رقي الرام SSD
+شاشة زرقاء Blue Screen,Ordinateur,critique,1. صوري Stop Code 2. Safe Mode 3. استعادة النظام 4. افحص الرام MemTest86
+pc ne démarre pas,Ordinateur,critique,1. افصل USB 2. BIOS ترتيب الإقلاع 3. Startup Repair 4. ch
+description,category,urgency,solution
+الطابعة لا تطبع ورق,Imprimante,moyen,1. تحقق كابل USB 2. تأكد من الورق والحبر 3. امسح Print Queue 4. أعد تشغيل Print Spooler
+طابعة عالقة Paper Jam,Imprimante,élevé,1. أوقف الطابعة 2. اسحب الورق ببطء 3. تأكد من عدم بقاء قصاصات 4. أعد التشغيل
+printer imprimante encre,Imprimante,moyen,1. تحقق من مستوى الحبر 2. شغل تنظيف الرؤوس 3. استبدل الكارتريج الفارغ
+limprimante ne fonctionne pas,Imprimante,moyen,1. تحقق كابل USB 2. تأكد الطابعة مشغلة 3. اجعلها افتراضية 4. أعد تثبيت Driver
+طابعة تطبع ورق فاضي,Imprimante,élevé,1. تحقق من الكارتريج 2. شغل تنظيف الرأس 3. تأكد من إعدادات الطباعة
+imprimante bourrage papier,Imprimante,élevé,1. افتح الباب الخلفي 2. أزل الورق العالق 3. تحقق من البكرات 4. أعد التشغيل
+الطابعة بطيئة جدا,Imprimante,moyen,1. قلل جودة الطباعة 2. تحقق من الرام 3. امسح الطابور 4. حدث Driver
+imprimante wifi ne se connecte pas,Imprimante,élevé,1. أعد تشغيل الراوتر والطابعة 2. تأكد من نفس الشبكة 3. أعد إضافة الطابعة
+الطابعة تصدر صوت غريب,Imprimante,moyen,1. أوقف الطابعة 2. تحقق من البكرات 3. نظف من الداخل 4. استدعي التقني
+طابعة لا تسحب الورق,Imprimante,moyen,1. نظف البكرات بقطعة قماش 2. رص الورق جيدا 3. تحقق من الحجم
+imprimante lignes blanches,Imprimante,moyen,1. تنظيف رأس الطباعة 2. تحقق من الحبر 3. طباعة صفحة اختبار
+طابعة تطبع ملون باهت,Imprimante,moyen,1. تحقق من إعدادات الألوان 2. نظف الكارتريج 3. استبدل الحبر
+imprimante erreur 0x,Imprimante,élevé,1. أعد تشغيل الطابعة 2. حدث Firmware 3. تواصل مع الدعم
+الطابعة لا تظهر على الحاسوب,Imprimante,élevé,1. تحقق كابل USB 2. أضف طابعة يدوي 3. Driver جديد
+imprimante double impression,Imprimante,moyen,1. امسح الطابور 2. أعد تثبيت Driver 3. تحقق من إعدادات النسخ
+طابعة تستهلك حبر كثير,Imprimante,moyen,1. قلل جودة الطباعة 2. استعمل Draft Mode 3. تحقق من التسريب
+imprimante bruit moteur,Imprimante,moyen,1. نظف البكرات 2. زيّت الأجزاء المتحركة 3. استدعي الصيانة
+طابعة تطبع على جنب,Imprimante,moyen,1. رص الورق 2. عدل الهوامش 3. تحقق من إعدادات الصفحة
+imprimante hors ligne,Imprimante,moyen,1. اجعلها Online 2. تحقق من الكابل 3. أعد التشغيل
+طابعة تسخن كثير,Imprimante,élevé,1. أوقفها لتبرد 2. نظف من الغبار 3. تأكد من التهوية
+imprimante code erreur E3,Imprimante,élevé,1. راجع دليل الطابعة 2. تحقق من الورق 3. إعادة ضبط المصنع
+طابعة لا تقرأ USB,Imprimante,moyen,1. جرب USB آخر 2. فرمت الفلاش FAT32 3. حدث Driver
+imprimante tâche encre,Imprimante,moyen,1. تنظيف رأس الطباعة 2. استبدل الكارتريج 3. طباعة عميقة
+طابعة تطبع خطوط,Imprimante,moyen,1. تنظيف الرأس 2. محاذاة الرأس 3. تحقق من الحبر
+imprimante papier froissé,Imprimante,moyen,1. استعمل ورق جديد 2. عدل الدليل 3. نظف البكرات
+طابعة لا تستجيب,Imprimante,élevé,1. إعادة تشغيل 2. Reset مصنع 3. تحديث Firmware
+imprimante mémoire pleine,Imprimante,moyen,1. امسح المهام القديمة 2. قلل دقة الطباعة 3. أعد التشغيل
+طابعة تطبع رموز غريبة,Imprimante,moyen,1. Driver صحيح 2. ترميز UTF-8 3. أعد التثبيت
+imprimante bac papier vide,Imprimante,moyen,1. أضف ورق 2. رص الورق 3. تحقق من السينسور
+طابعة لاسلكية بطيئة,Imprimante,moyen,1. قرب الراوتر 2. غير القناة 3. كابل Ethernet
+الكمبيوتر بطيء جدا,Ordinateur,moyen,1. Task Manager Ctrl+Shift+Esc 2. سكر البرامج الثقيلة 3. Disk Cleanup 4. فحص فيروسات 5. عطل برامج الإقلاع
+ordinateur pc lent,Ordinateur,moyen,1. Task Manager 2. سكر البرامج الثقيلة 3. Disk Cleanup 4. فحص فيروسات 5. رقي الرام SSD
+شاشة زرقاء Blue Screen,Ordinateur,critique,1. صوري Stop Code 2. Safe Mode 3. استعادة النظام 4. افحص الرام MemTest86
+pc ne démarre pas,Ordinateur,critique,1. افصل USB 2. BIOS ترتيب الإقلاع 3. Startup Repair 4. chkdsk للهارد
+الكمبيوتر يسخن كثير,Ordinateur,moyen,1. نظف المروحة والغبار 2. غير مكان الجهاز 3. راقب الحرارة HWMonitor 4. بدل المعجون الحراري
+ordinateur se bloque freeze,Ordinateur,élevé,1. Ctrl+Alt+Del 2. أغلق البرنامج 3. تحقق من الرام 4. فحص الهارد
+pc redémarre tout seul,Ordinateur,critique,1. عطل إعادة التشغيل التلقائي 2
