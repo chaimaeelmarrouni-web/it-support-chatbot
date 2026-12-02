@@ -1,92 +1,121 @@
-description,category,urgency,solution
-الطابعة لا تطبع,Imprimante,moyen,1. تحقق من توصيل كابل USB أو الشبكة 2. تأكد أن الطابعة مشغلة وفيها ورق وحبر 3. اجعلها الطابعة الافتراضية من لوحة التحكم 4. امسح قائمة الانتظار Print Queue 5. أعد تشغيل خدمة Print Spooler 6. أعد تثبيت تعريف الطابعة Driver
-الطابعة ماكتبغيش تطبع,Imprimante,moyen,1. تحقق من توصيل كابل USB أو الشبكة 2. تأكد أن الطابعة مشغلة وفيها ورق وحبر 3. اجعلها الطابعة الافتراضية من لوحة التحكم 4. امسح قائمة الانتظار Print Queue 5. أعد تشغيل خدمة Print Spooler 6. أعد تثبيت تعريف الطابعة Driver
-الطابعة تطبع ورق فارغ,Imprimante,moyen,1. تحقق من مستوى الحبر أو التونر 2. شغل تنظيف رأس الطباعة من إعدادات الطابعة 3. تأكد من نوع الورق المناسب 4. فحص الكارتريج وإعادة تركيبه
-الطابعة عالقة Paper Jam,Imprimante,élevé,1. أوقف الطابعة وافصلها 2. افتح الغطاء الأمامي والخلفي 3. اسحب الورق العالق ببطء في اتجاه خروج الورق 4. تأكد من عدم بقاء قطع ورق صغيرة 5. أعد تشغيل الطابعة
-حبر الطابعة خلص,Imprimante,moyen,1. استبدل الكارتريج الفارغ بواحد جديد 2. شغل محاذاة الرؤوس Alignment من الإعدادات 3. اطبع صفحة اختبار للتأكد
-الويفي مقطوع,Réseau,élevé,1. أعد تشغيل الراوتر بفصله 30 ثانية 2. تحقق من كابل الإنترنت WAN 3. جرب جهاز آخر للتأكد المشكل عام 4. شغل مستكشف أخطاء الشبكة 5. تأكد من إعدادات IP و DNS 6. تواصل مع مزود الخدمة ISP
-ماكاينش انترنت,Réseau,élevé,1. أعد تشغيل الراوتر بفصله 30 ثانية 2. تحقق من كابل الإنترنت WAN 3. جرب جهاز آخر للتأكد المشكل عام 4. شغل مستكشف أخطاء الشبكة 5. تأكد من إعدادات IP و DNS 6. تواصل مع مزود الخدمة ISP
-الشبكة بطيئة جدا,Réseau,moyen,1. أعد تشغيل الراوتر 2. قرب من الراوتر وتجنب الحواجز 3. افصل الأجهزة المتصلة الغير ضرورية 4. غير قناة الوايفاي Channel من إعدادات الراوتر 5. افحص وجود فيروسات تستهلك النت
-ماكنقدرش نتصل بالسيرفر,Réseau,critique,1. تأكد من كابل الشبكة LAN متصل 2. جرب ping على السيرفر من CMD 3. تأكد من إعدادات DNS و Gateway 4. راجع مسؤول الشبكة للتحقق من صلاحيات الدخول
-الكمبيوتر بطيء,Ordinateur,moyen,1. افتح Task Manager Ctrl+Shift+Esc 2. سكر البرامج المستهلكة للـ CPU و RAM 3. شغل Disk Cleanup 4. فحص فيروسات ببرنامج محدث 5. عطل البرامج اللي تشتغل مع الإقلاع 6. فكر في ترقية الرام SSD
-الكمبيوتر ثقيل,Ordinateur,moyen,1. افتح Task Manager Ctrl+Shift+Esc 2. سكر البرامج المستهلكة للـ CPU و RAM 3. شغل Disk Cleanup 4. فحص فيروسات ببرنامج محدث 5. عطل البرامج اللي تشتغل مع الإقلاع 6. فكر في ترقية الرام SSD
-ordinateur lente,Ordinateur,moyen,1. افتح Task Manager Ctrl+Shift+Esc 2. سكر البرامج المستهلكة للـ CPU و RAM 3. شغل Disk Cleanup 4. فحص فيروسات ببرنامج محدث 5. عطل البرامج اللي تشتغل مع الإقلاع 6. فكر في ترقية الرام SSD
-pc lent,Ordinateur,moyen,1. افتح Task Manager Ctrl+Shift+Esc 2. سكر البرامج المستهلكة للـ CPU و RAM 3. شغل Disk Cleanup 4. فحص فيروسات ببرنامج محدث 5. عطل البرامج اللي تشتغل مع الإقلاع 6. فكر في ترقية الرام SSD
-الشاشة زرقاء Blue Screen,Ordinateur,critique,1. صوري كود الخطأ Stop Code 2. أعد التشغيل في الوضع الآمن Safe Mode 3. رجع النظام لنقطة استعادة 4. حدث تعاريف كرت الشاشة والشيبست 5. افحص الرام ب MemTest86 6. إلا استمر المشكل فهو عطل مادي
-الكمبيوتر كيطفي بوحدو,Ordinateur,critique,1. تحقق من التهوية وتنظيف الغبار من المروحة 2. راقب حرارة المعالج ببرنامج HWMonitor 3. جرب باور سبلاي آخر 4. افحص الرام و كرت الشاشة 5. حدث البيوس BIOS
-ماكيبغيش يقلع,Ordinateur,critique,1. افصل كل USB خارجي وأعد التشغيل 2. دخول BIOS وتأكد من ترتيب الإقلاع Boot 3. استعمل قرص إصلاح الويندوز Startup Repair 4. افحص الهارد ديسك ب chkdsk 5. نسخ البيانات وإعادة تثبيت النظام
-ماعنديش صوت,Ordinateur,moyen,1. تأكد من مستوى الصوت وماشي Mute 2. جرب سماعات أخرى 3. حدث تعريف كرت الصوت Driver 4. اختار جهاز الإخراج الصحيح من الإعدادات 5. شغل مستكشف أخطاء الصوت
-الشاشة سوداء,Ordinateur,critique,1. تأكد من كابل الشاشة متصل مزيان 2. جرب شاشة أخرى أو منفذ HDMI آخر 3. اضغط Win+Ctrl+Shift+B لإعادة تشغيل كرت الشاشة 4. اختبر الرام و كرت الشاشة
-الماوس أو الكيبورد ماخدامش,Ordinateur,moyen,1. جرب منفذ USB آخر 2. أعد توصيل الجهاز 3. حدث تعاريف USB 4. جرب الجهاز على حاسوب آخر للتأكد 5. شغل مستكشف أخطاء الأجهزة
-القرص الصلب ممتلئ,Ordinateur,moyen,1. شغل Disk Cleanup وحذف الملفات المؤقتة 2. انقل الملفات الكبيرة لهارد خارجي 3. احذف البرامج الغير مستعملة 4. استعمل WinDirStat لمعرفة الملفات الضخمة
-ماكنقدرش ندخل للسيستيم,Logiciel,critique,1. تأكد من كلمة السر و CAPS LOCK مطفي 2. استعمل خيار نسيت كلمة السر 3. دخول الوضع الآمن وجربي حساب Admin 4. استعملي قرص استعادة النظام 5. نسخ الملفات وإعادة تثبيت الويندوز
-نسيت كلمة السر,Logiciel,moyen,1. استعمل خيار إعادة تعيين كلمة السر 2. دخول بحساب Microsoft لو كنت مسجلة به 3. استعملي قرص إعادة تعيين كلمة السر 4. كآخر حل إعادة تثبيت النظام مع الاحتفاظ بالملفات
-البرنامج كيخرج بوحدو,Logiciel,moyen,1. حدث البرنامج لآخر نسخة 2. شغله كمسؤول Run as Administrator 3. مسح ملفات Temp و Cache 4. عيد تثبيت البرنامج 5. تأكد أن جهازك يلبي المتطلبات
-البرنامج مايتثبتش,Logiciel,moyen,1. شغلي ملف التثبيت كمسؤول 2. عطلي الأنتيفيروس مؤقتا 3. تأكدي من مساحة كافية في القرص 4. حدث الويندوز 5. نزلي النسخة المتوافقة مع نظامك 32bit أو 64bit
-خطأ DLL مفقود,Logiciel,moyen,1. أعد تثبيت البرنامج 2. نزلي ملف DLL من موقع مايكروسوفت الرسمي 3. شغلي sfc /scannow من CMD 4. حدث Visual C++ Redistributable
-الويندوز تحديث عالق,Logiciel,moyen,1. أعد تشغيل الجهاز 2. شغل مستكشف أخطاء Windows Update 3. مسح ملفات التحديث من مجلد SoftwareDistribution 4. جرب التحديث يدويا من موقع مايكروسوفت
-ماكنقدرش نفتح ملف,Logiciel,moyen,1. تأكدي أن عندك البرنامج المناسب 2. جربي برنامج آخر مثل LibreOffice للملفات Office 3. افحصي الملف بفيروس 4. استعملي أداة إصلاح الملفات إن وجدت
-الفايروس مسح الملفات,Logiciel,critique,1. افصلي النت فورا 2. شغلي فحص كامل ببرنامج قوي مثل Malwarebytes 3. استعملي برنامج استعادة الملفات Recuva 4. غيري كل كلمات السر من جهاز آخر 5. فورمات كامل كآخر حل
-pc lent,Ordinateur,moyen,1. افتح Task Manager 2. سكر البرامج الثقيلة 3. Disk Cleanup 4. فحص فيروسات
-ordinateur bloque,Ordinateur,élevé,1. اضغط Ctrl+Alt+Del 2. سكر البرنامج المعلق 3. أعد تشغيل الجهاز 4. افحص الرام
-imprimante bloquée,Imprimante,élevé,1. أوقف الطابعة 2. اسحب الورق العالق 3. تأكد من عدم بقاء قصاصات 4. أعد التشغيل
-wifi ne marche pas,Réseau,élevé,1. أعد تشغيل الراوتر 2. تحقق من كابل WAN 3. جرب جهاز آخر 4. شغل مستكشف أخطاء الشبكة
-écran noir,Ordinateur,critique,1. تأكد من كابل الشاشة 2. جرب شاشة أخرى 3. Win+Ctrl+Shift+B 4. اختبر الرام
-pas de son,Ordinateur,moyen,1. تأكد مستوى الصوت 2. جرب سماعات أخرى 3. حدث تعريف الصوت 4. اختار جهاز الإخراج
-souris ne marche pas,Ordinateur,moyen,1. جرب USB آخر 2. أعد توصيل الماوس 3. حدث تعريف USB 4. جرب على حاسوب آخر
-clavier bloqué,Ordinateur,moyen,1. جرب USB آخر 2. أعد توصيل الكيبورد 3. اضغط Num Lock 4. شغل On-Screen Keyboard
-l imprimante ne fonctionne pas,Imprimante,moyen,1. تحقق كابل USB 2. تأكد من الورق والحبر 3. امسح Print Queue 4. أعد تشغيل Print Spooler 5. أعد تثبيت Driver
-imprimante ne marche pas,Imprimante,moyen,1. تحقق كابل USB 2. تأكد من الورق والحبر 3. امسح Print Queue 4. أعد تشغيل Print Spooler 5. أعد تثبيت Driver
-الطابعة لا تعمل,Imprimante,moyen,1. تحقق كابل USB 2. تأكد من الورق والحبر 3. امسح Print Queue 4. أعد تشغيل Print Spooler 5. أعد تثبيت Driver
-طابعة لا تطبع,Imprimante,moyen,1. تحقق كابل USB 2. تأكد من الورق والحبر 3. امسح Print Queue 4. أعد تشغيل Print Spooler 5. أعد تثبيت Driver
-الطابعة لا تطبع ورق,Imprimante,moyen,1. تحقق كابل USB 2. تأكد من الورق والحبر 3. امسح Print Queue 4. أعد تشغيل Print Spooler
-طابعة عالقة Paper Jam,Imprimante,élevé,1. أوقف الطابعة 2. اسحب الورق ببطء 3. تأكد من عدم بقاء قصاصات 4. أعد التشغيل
-printer imprimante encre,Imprimante,moyen,1. تحقق من مستوى الحبر 2. شغل تنظيف الرؤوس 3. استبدل الكارتريج الفارغ
-طابعة تطبع ورق فاضي,Imprimante,élevé,1. تحقق من الكارتريج 2. شغل تنظيف الرأس 3. تأكد من إعدادات الطباعة
-imprimante bourrage papier,Imprimante,élevé,1. افتح الباب الخلفي 2. أزل الورق العالق 3. تحقق من البكرات 4. أعد التشغيل
-الطابعة بطيئة جدا,Imprimante,moyen,1. قلل جودة الطباعة 2. تحقق من الرام 3. امسح الطابور 4. حدث Driver
-imprimante wifi ne se connecte pas,Imprimante,élevé,1. أعد تشغيل الراوتر والطابعة 2. تأكد من نفس الشبكة 3. أعد إضافة الطابعة
-الطابعة تصدر صوت غريب,Imprimante,moyen,1. أوقف الطابعة 2. تحقق من البكرات 3. نظف من الداخل 4. استدعي التقني
-طابعة لا تسحب الورق,Imprimante,moyen,1. نظف البكرات بقطعة قماش 2. رص الورق جيدا 3. تحقق من الحجم
-الكمبيوتر بطيء جدا,Ordinateur,moyen,1. Task Manager Ctrl+Shift+Esc 2. سكر البرامج الثقيلة 3. Disk Cleanup 4. فحص فيروسات 5. عطل برامج الإقلاع
-ordinateur pc lent,Ordinateur,moyen,1. Task Manager 2. سكر البرامج الثقيلة 3. Disk Cleanup 4. فحص فيروسات 5. رقي الرام SSD
-شاشة زرقاء Blue Screen,Ordinateur,critique,1. صوري Stop Code 2. Safe Mode 3. استعادة النظام 4. افحص الرام MemTest86
-pc ne démarre pas,Ordinateur,critique,1. افصل USB 2. BIOS ترتيب الإقلاع 3. Startup Repair 4. ch
-description,category,urgency,solution
-الطابعة لا تطبع ورق,Imprimante,moyen,1. تحقق كابل USB 2. تأكد من الورق والحبر 3. امسح Print Queue 4. أعد تشغيل Print Spooler
-طابعة عالقة Paper Jam,Imprimante,élevé,1. أوقف الطابعة 2. اسحب الورق ببطء 3. تأكد من عدم بقاء قصاصات 4. أعد التشغيل
-printer imprimante encre,Imprimante,moyen,1. تحقق من مستوى الحبر 2. شغل تنظيف الرؤوس 3. استبدل الكارتريج الفارغ
-limprimante ne fonctionne pas,Imprimante,moyen,1. تحقق كابل USB 2. تأكد الطابعة مشغلة 3. اجعلها افتراضية 4. أعد تثبيت Driver
-طابعة تطبع ورق فاضي,Imprimante,élevé,1. تحقق من الكارتريج 2. شغل تنظيف الرأس 3. تأكد من إعدادات الطباعة
-imprimante bourrage papier,Imprimante,élevé,1. افتح الباب الخلفي 2. أزل الورق العالق 3. تحقق من البكرات 4. أعد التشغيل
-الطابعة بطيئة جدا,Imprimante,moyen,1. قلل جودة الطباعة 2. تحقق من الرام 3. امسح الطابور 4. حدث Driver
-imprimante wifi ne se connecte pas,Imprimante,élevé,1. أعد تشغيل الراوتر والطابعة 2. تأكد من نفس الشبكة 3. أعد إضافة الطابعة
-الطابعة تصدر صوت غريب,Imprimante,moyen,1. أوقف الطابعة 2. تحقق من البكرات 3. نظف من الداخل 4. استدعي التقني
-طابعة لا تسحب الورق,Imprimante,moyen,1. نظف البكرات بقطعة قماش 2. رص الورق جيدا 3. تحقق من الحجم
-imprimante lignes blanches,Imprimante,moyen,1. تنظيف رأس الطباعة 2. تحقق من الحبر 3. طباعة صفحة اختبار
-طابعة تطبع ملون باهت,Imprimante,moyen,1. تحقق من إعدادات الألوان 2. نظف الكارتريج 3. استبدل الحبر
-imprimante erreur 0x,Imprimante,élevé,1. أعد تشغيل الطابعة 2. حدث Firmware 3. تواصل مع الدعم
-الطابعة لا تظهر على الحاسوب,Imprimante,élevé,1. تحقق كابل USB 2. أضف طابعة يدوي 3. Driver جديد
-imprimante double impression,Imprimante,moyen,1. امسح الطابور 2. أعد تثبيت Driver 3. تحقق من إعدادات النسخ
-طابعة تستهلك حبر كثير,Imprimante,moyen,1. قلل جودة الطباعة 2. استعمل Draft Mode 3. تحقق من التسريب
-imprimante bruit moteur,Imprimante,moyen,1. نظف البكرات 2. زيّت الأجزاء المتحركة 3. استدعي الصيانة
-طابعة تطبع على جنب,Imprimante,moyen,1. رص الورق 2. عدل الهوامش 3. تحقق من إعدادات الصفحة
-imprimante hors ligne,Imprimante,moyen,1. اجعلها Online 2. تحقق من الكابل 3. أعد التشغيل
-طابعة تسخن كثير,Imprimante,élevé,1. أوقفها لتبرد 2. نظف من الغبار 3. تأكد من التهوية
-imprimante code erreur E3,Imprimante,élevé,1. راجع دليل الطابعة 2. تحقق من الورق 3. إعادة ضبط المصنع
-طابعة لا تقرأ USB,Imprimante,moyen,1. جرب USB آخر 2. فرمت الفلاش FAT32 3. حدث Driver
-imprimante tâche encre,Imprimante,moyen,1. تنظيف رأس الطباعة 2. استبدل الكارتريج 3. طباعة عميقة
-طابعة تطبع خطوط,Imprimante,moyen,1. تنظيف الرأس 2. محاذاة الرأس 3. تحقق من الحبر
-imprimante papier froissé,Imprimante,moyen,1. استعمل ورق جديد 2. عدل الدليل 3. نظف البكرات
-طابعة لا تستجيب,Imprimante,élevé,1. إعادة تشغيل 2. Reset مصنع 3. تحديث Firmware
-imprimante mémoire pleine,Imprimante,moyen,1. امسح المهام القديمة 2. قلل دقة الطباعة 3. أعد التشغيل
-طابعة تطبع رموز غريبة,Imprimante,moyen,1. Driver صحيح 2. ترميز UTF-8 3. أعد التثبيت
-imprimante bac papier vide,Imprimante,moyen,1. أضف ورق 2. رص الورق 3. تحقق من السينسور
-طابعة لاسلكية بطيئة,Imprimante,moyen,1. قرب الراوتر 2. غير القناة 3. كابل Ethernet
-الكمبيوتر بطيء جدا,Ordinateur,moyen,1. Task Manager Ctrl+Shift+Esc 2. سكر البرامج الثقيلة 3. Disk Cleanup 4. فحص فيروسات 5. عطل برامج الإقلاع
-ordinateur pc lent,Ordinateur,moyen,1. Task Manager 2. سكر البرامج الثقيلة 3. Disk Cleanup 4. فحص فيروسات 5. رقي الرام SSD
-شاشة زرقاء Blue Screen,Ordinateur,critique,1. صوري Stop Code 2. Safe Mode 3. استعادة النظام 4. افحص الرام MemTest86
-pc ne démarre pas,Ordinateur,critique,1. افصل USB 2. BIOS ترتيب الإقلاع 3. Startup Repair 4. chkdsk للهارد
-الكمبيوتر يسخن كثير,Ordinateur,moyen,1. نظف المروحة والغبار 2. غير مكان الجهاز 3. راقب الحرارة HWMonitor 4. بدل المعجون الحراري
-ordinateur se bloque freeze,Ordinateur,élevé,1. Ctrl+Alt+Del 2. أغلق البرنامج 3. تحقق من الرام 4. فحص الهارد
-pc redémarre tout seul,Ordinateur,critique,1. عطل إعادة التشغيل التلقائي 2
+﻿description,category,urgency,solution
+L'imprimante ne démarre pas,Imprimante,moyen,"Vérifier que le câble d'alimentation est correctement branché. Contrôler la prise électrique et l'interrupteur. Redémarrer l'imprimante. Si le problème persiste, contacter le service de maintenance."
+L'imprimante n'imprime aucun document,Imprimante,moyen,"Vérifier la connexion USB ou réseau. Contrôler le niveau de papier et d'encre. Définir l'imprimante comme imprimante par défaut. Vider la file d'attente, puis relancer l'impression."
+L'imprimante affiche le statut hors ligne,Imprimante,moyen,"Vérifier que l'imprimante est allumée et connectée au réseau. Dans les paramètres d'impression, désactiver le mode hors connexion. Redémarrer l'imprimante et l'ordinateur."
+Un bourrage papier est détecté,Imprimante,élevé,Éteindre l'imprimante et suivre les consignes du fabricant. Ouvrir les compartiments accessibles et retirer doucement le papier dans le sens du chemin d'impression. Vérifier qu'aucun morceau ne reste à l'intérieur avant de redémarrer.
+L'imprimante produit des pages blanches,Imprimante,moyen,"Vérifier le niveau d'encre ou de toner. Contrôler que les cartouches sont correctement installées. Lancer un nettoyage des têtes d'impression, puis imprimer une page de test."
+Le niveau d'encre est faible,Imprimante,moyen,Consulter les niveaux d'encre depuis le panneau de l'imprimante ou le logiciel du fabricant. Préparer une cartouche compatible et la remplacer lorsque cela est nécessaire. Effectuer une page de test après remplacement.
+Les impressions présentent des lignes blanches,Imprimante,moyen,"Lancer le nettoyage des têtes d'impression depuis les paramètres. Vérifier le niveau d'encre et effectuer un alignement des têtes. Si les lignes persistent, contrôler les cartouches."
+Les documents sont imprimés avec des caractères illisibles,Imprimante,moyen,Vérifier que le pilote installé correspond au modèle de l'imprimante. Supprimer le document de la file d'attente et relancer l'impression. Réinstaller le pilote depuis le site officiel du fabricant si nécessaire.
+L'imprimante n'est pas détectée par l'ordinateur,Imprimante,élevé,Contrôler le câble USB ou la connexion réseau. Essayer un autre port USB si nécessaire. Ouvrir les paramètres des imprimantes pour ajouter le périphérique. Installer le pilote officiel adapté au modèle.
+L'imprimante réseau ne se connecte pas,Imprimante,élevé,Vérifier que l'imprimante et l'ordinateur utilisent le même réseau. Redémarrer l'imprimante et le point d'accès. Contrôler l'adresse IP de l'imprimante et vérifier sa connectivité avec le service informatique.
+La qualité d'impression est très faible,Imprimante,moyen,Vérifier le type et la qualité du papier sélectionnés. Augmenter la qualité d'impression dans les préférences. Contrôler le niveau d'encre ou de toner et nettoyer les têtes si nécessaire.
+L'imprimante imprime plusieurs copies du même document,Imprimante,moyen,Vérifier le nombre de copies dans la fenêtre d'impression. Annuler les tâches en double dans la file d'attente. Relancer une seule impression de test.
+Le papier n'est pas entraîné par l'imprimante,Imprimante,moyen,Retirer le papier du bac et vérifier qu'il n'est ni froissé ni humide. Réaligner les guides du bac. Nettoyer délicatement les rouleaux accessibles selon les recommandations du fabricant.
+L'imprimante fait un bruit inhabituel,Imprimante,élevé,Arrêter l'impression et éteindre l'appareil. Vérifier l'absence de papier ou d'objet coincé dans les parties accessibles. Ne pas démonter les composants internes. Signaler le problème au technicien de maintenance.
+L'imprimante met trop de temps à imprimer,Imprimante,moyen,Vérifier la taille du document et la qualité d'impression sélectionnée. Contrôler la connexion réseau. Supprimer les tâches bloquées et redémarrer le service de spouleur d'impression si nécessaire.
+Le voyant de l'imprimante clignote en permanence,Imprimante,moyen,"Lire le message affiché sur l'écran ou consulter le code lumineux dans le manuel. Vérifier le papier, les cartouches et les capots. Redémarrer l'appareil après correction."
+Le scanner de l'imprimante multifonction ne fonctionne pas,Imprimante,moyen,Vérifier la connexion du périphérique. Contrôler que le pilote et le logiciel de numérisation sont installés. Tester la numérisation depuis le panneau de l'appareil ou depuis un autre poste.
+L'impression est décalée sur la page,Imprimante,moyen,Vérifier le format du papier dans le bac et dans les paramètres du document. Contrôler les marges et l'orientation de la page. Lancer une impression de test.
+L'imprimante signale un bac à papier vide alors qu'il est rempli,Imprimante,moyen,"Retirer puis remettre le papier en respectant les guides. Vérifier que le bac est correctement inséré. Si le message persiste, faire contrôler le capteur de papier."
+Le toner laisse des traces sur les feuilles,Imprimante,moyen,Vérifier l'état et la compatibilité de la cartouche de toner. Consulter la procédure de nettoyage du fabricant. Remplacer la cartouche si elle est endommagée ou en fin de vie.
+L'imprimante refuse une cartouche neuve,Imprimante,moyen,Vérifier la compatibilité de la cartouche avec le modèle. Contrôler que les protections de transport ont été retirées. Réinstaller la cartouche conformément au manuel.
+La file d'attente d'impression reste bloquée,Imprimante,élevé,"Ouvrir la file d'attente et annuler les tâches bloquées. Redémarrer l'imprimante et l'ordinateur. Si nécessaire, demander au technicien de redémarrer le service de spouleur d'impression."
+L'imprimante demande régulièrement une authentification,Imprimante,moyen,Vérifier les paramètres d'authentification du serveur d'impression. Contrôler les identifiants du compte autorisé. Contacter l'administrateur si les droits d'impression ont changé.
+L'impression recto verso ne fonctionne pas,Imprimante,moyen,Vérifier que le modèle prend en charge l'impression recto verso automatique. Activer l'option dans les préférences d'impression. Contrôler le pilote et effectuer un test avec un document court.
+L'imprimante affiche un code d'erreur,Imprimante,élevé,Noter précisément le code affiché. Consulter la documentation officielle du modèle. Effectuer uniquement les opérations de réinitialisation recommandées et transmettre le code au service de maintenance.
+L'imprimante perd régulièrement sa connexion Wi-Fi,Imprimante,élevé,Vérifier la stabilité du réseau sans fil et la distance avec le routeur. Redémarrer les équipements réseau si cela est autorisé. Contrôler les paramètres Wi-Fi de l'imprimante avec le support informatique.
+Les couleurs imprimées ne correspondent pas à l'écran,Imprimante,moyen,Vérifier les paramètres de couleur et le profil d'impression. Contrôler les niveaux des cartouches couleur. Imprimer une page de test et effectuer un alignement si nécessaire.
+L'imprimante s'éteint pendant une impression,Imprimante,élevé,"Vérifier le câble d'alimentation et la stabilité de la prise électrique. Éviter les multiprises surchargées. Si l'arrêt se reproduit, arrêter l'utilisation et contacter la maintenance."
+Le format A4 n'est pas reconnu par l'imprimante,Imprimante,moyen,Sélectionner le format A4 dans les paramètres du document et du pilote. Vérifier les guides du bac et le format du papier chargé. Réaliser une impression de test.
+L'imprimante demande de remplacer le bac de récupération,Imprimante,moyen,Consulter le message exact et le manuel du modèle. Remplacer ou vider le bac uniquement selon la procédure du fabricant. Ne pas forcer les éléments internes.
+La connexion Internet est indisponible,Réseau,élevé,"Vérifier les voyants du modem et du routeur. Contrôler les câbles réseau. Tester la connexion depuis un autre appareil. Si plusieurs postes sont concernés, signaler l'incident au responsable réseau."
+Le réseau Wi-Fi ne s'affiche pas,Réseau,moyen,Vérifier que le Wi-Fi est activé sur l'ordinateur. Redémarrer l'adaptateur sans fil. Vérifier que le point d'accès diffuse son réseau et contacter le support si le réseau reste invisible.
+La connexion réseau est très lente,Réseau,moyen,Tester la connexion sur plusieurs appareils. Vérifier l'utilisation de la bande passante et la qualité du signal Wi-Fi. Redémarrer les équipements réseau si cela est autorisé et transmettre les résultats au support.
+L'ordinateur ne parvient pas à joindre le serveur,Réseau,critique,Vérifier la connexion physique au réseau. Tester la résolution DNS et la passerelle avec les outils de diagnostic autorisés. Vérifier si le serveur est disponible et alerter immédiatement l'administrateur réseau.
+L'adresse IP de l'ordinateur est incorrecte,Réseau,élevé,Exécuter la commande ipconfig pour consulter la configuration. Vérifier que l'attribution automatique ou l'adresse statique correspond aux paramètres du réseau. Ne pas modifier l'adresse sans autorisation du support.
+Le message adresse IP non valide apparaît,Réseau,élevé,Vérifier l'état de l'adaptateur réseau. Contrôler les paramètres DHCP et l'absence de conflit d'adresse IP. Transmettre les informations de configuration au technicien réseau.
+Le câble Ethernet n'est pas reconnu,Réseau,moyen,Vérifier que le câble est correctement connecté aux deux extrémités. Tester un autre câble et un autre port réseau autorisé. Contrôler l'état de la carte réseau.
+Le réseau se déconnecte fréquemment,Réseau,élevé,Vérifier la stabilité du câble ou du signal Wi-Fi. Consulter les journaux de connexion si disponibles. Tester un autre port ou point d'accès et signaler les interruptions répétées.
+La connexion VPN échoue,Réseau,élevé,Vérifier la connexion Internet et les paramètres du client VPN. Contrôler la date et l'heure du poste. Vérifier les identifiants et l'état du service VPN auprès de l'administrateur.
+Le nom du serveur ne peut pas être résolu,Réseau,élevé,Tester la résolution du nom avec nslookup. Vérifier les serveurs DNS configurés et la connectivité réseau. Transmettre le résultat au responsable réseau avant toute modification.
+Le partage réseau est inaccessible,Réseau,élevé,Vérifier que le poste est connecté au réseau de l'établissement. Contrôler le chemin du partage et les autorisations du compte. Vérifier la disponibilité du serveur de fichiers.
+Le ping vers la passerelle échoue,Réseau,élevé,Vérifier l'adresse IP et le masque réseau. Contrôler le câble ou la connexion Wi-Fi. Tester un autre port réseau et transmettre les résultats au technicien.
+Le Wi-Fi fonctionne sur les téléphones mais pas sur le PC,Réseau,moyen,Vérifier que le mode avion est désactivé et que l'adaptateur Wi-Fi est actif. Oublier puis reconnecter le réseau si les règles de l'établissement le permettent. Mettre à jour le pilote officiel.
+Le réseau local est inaccessible,Réseau,critique,Vérifier si plusieurs postes sont touchés. Contrôler les équipements réseau et les voyants des commutateurs. Alerter l'administrateur réseau sans redémarrer les équipements centraux sans autorisation.
+Le serveur DHCP ne fournit pas d'adresse IP,Réseau,élevé,Vérifier la connexion au réseau et l'état de l'adaptateur. Contrôler la configuration DHCP avec l'administrateur. Noter le résultat de ipconfig /all pour faciliter le diagnostic.
+La connexion est limitée ou sans accès Internet,Réseau,élevé,"Vérifier l'adresse IP, la passerelle et les DNS. Tester l'accès à une ressource interne puis à Internet. Comparer avec un autre poste et transmettre les résultats au support."
+Un conflit d'adresse IP est détecté,Réseau,élevé,Noter le message d'erreur et l'adresse concernée. Déconnecter temporairement le poste du réseau si nécessaire. Demander à l'administrateur de vérifier les réservations DHCP et les adresses statiques.
+Le réseau sans fil présente un signal faible,Réseau,moyen,Rapprocher le poste du point d'accès et limiter les obstacles. Vérifier l'état de l'adaptateur Wi-Fi. Signaler les zones de couverture insuffisante au responsable réseau.
+Le serveur de fichiers ne répond plus,Réseau,critique,Vérifier si l'incident concerne plusieurs utilisateurs. Tester la connectivité du serveur et consulter son état avec l'équipe autorisée. Informer immédiatement l'administrateur système.
+L'accès à un site interne est impossible,Réseau,élevé,Vérifier que le poste est connecté au réseau interne. Tester l'adresse du service et la résolution DNS. Vérifier les droits d'accès et informer l'administrateur du service.
+La connexion VPN est très lente,Réseau,moyen,Tester la connexion Internet avant d'activer le VPN. Vérifier le serveur VPN sélectionné et les éventuelles interruptions. Transmettre les mesures au support informatique.
+Le partage de fichiers demande un mot de passe en boucle,Réseau,moyen,Vérifier que le compte utilisé dispose des droits nécessaires. Contrôler les identifiants enregistrés et l'accès au domaine. Demander une vérification des autorisations à l'administrateur.
+Le câble réseau semble endommagé,Réseau,élevé,Débrancher le câble endommagé et le remplacer par un câble certifié. Vérifier l'état des connecteurs et du port réseau. Signaler tout dommage à la maintenance.
+Le pare-feu bloque une application professionnelle,Réseau,élevé,Noter le nom de l'application et le message de blocage. Vérifier les règles de sécurité avec l'administrateur. Ne pas désactiver le pare-feu ni contourner les politiques de sécurité.
+La connexion Internet est coupée dans plusieurs bureaux,Réseau,critique,Vérifier l'étendue de l'incident et l'état des équipements accessibles. Éviter toute manipulation des équipements centraux. Alerter immédiatement le responsable réseau et consigner les zones touchées.
+Le point d'accès Wi-Fi ne répond plus,Réseau,élevé,Vérifier son alimentation et les voyants d'état. Confirmer si d'autres points d'accès fonctionnent. Contacter l'administrateur réseau avant toute réinitialisation.
+L'accès à une application distante échoue,Réseau,élevé,Tester l'accès aux autres services internes. Vérifier la connexion VPN ou réseau et les identifiants. Noter l'heure et le message d'erreur puis contacter le support applicatif.
+La navigation Internet affiche une erreur DNS,Réseau,moyen,"Tester plusieurs sites et vérifier la résolution DNS avec nslookup. Contrôler les paramètres réseau. Si l'incident touche plusieurs postes, prévenir l'administrateur réseau."
+Le débit réseau varie fortement,Réseau,moyen,Effectuer plusieurs tests à différents moments. Comparer une connexion filaire et Wi-Fi si possible. Noter les horaires et les postes concernés pour aider au diagnostic.
+L'ordinateur ne détecte aucun réseau sans fil,Réseau,élevé,Vérifier le mode avion et l'activation de la carte Wi-Fi. Contrôler le gestionnaire de périphériques. Réinstaller le pilote officiel si nécessaire avec l'accord du support.
+L'ordinateur est très lent,Ordinateur,moyen,Ouvrir le Gestionnaire des tâches avec Ctrl+Maj+Échap. Identifier les applications qui consomment beaucoup de mémoire ou de processeur. Fermer uniquement les applications non essentielles et vérifier l'espace disque.
+L'ordinateur se bloque régulièrement,Ordinateur,élevé,Noter les circonstances du blocage. Vérifier l'utilisation de la mémoire et du processeur. Redémarrer le poste si nécessaire et lancer un diagnostic matériel avec le support.
+L'écran reste noir au démarrage,Ordinateur,critique,"Vérifier l'alimentation et les connexions de l'écran. Tester un autre câble ou écran si disponible. Si le poste ne démarre toujours pas, interrompre les manipulations et contacter la maintenance."
+Un écran bleu apparaît avec un code d'arrêt,Ordinateur,critique,"Photographier ou noter le code d'arrêt. Déconnecter les périphériques récemment ajoutés. Signaler l'incident au support pour analyser les pilotes, la mémoire et les journaux système."
+L'ordinateur redémarre sans intervention,Ordinateur,critique,Noter l'heure et la fréquence des redémarrages. Vérifier les messages d'erreur et la température du poste. Ne pas ouvrir le boîtier ; demander un diagnostic matériel et logiciel.
+L'ordinateur ne s'allume plus,Ordinateur,critique,"Vérifier le câble d'alimentation, l'adaptateur et la prise électrique. Observer les voyants et les ventilateurs. Si aucun signe d'alimentation n'apparaît, contacter la maintenance."
+Le système d'exploitation ne démarre pas,Ordinateur,critique,Débrancher les périphériques externes non indispensables. Noter le message affiché au démarrage. Utiliser les outils de réparation officiels avec l'assistance du technicien afin de protéger les données.
+Le clavier ne répond plus,Ordinateur,moyen,Vérifier la connexion USB ou Bluetooth et l'état des piles. Tester un autre port ou clavier. Contrôler le périphérique dans le Gestionnaire de périphériques.
+La souris ne fonctionne plus,Ordinateur,moyen,"Vérifier le câble, le récepteur ou les piles. Tester un autre port USB et nettoyer le capteur. Essayer une autre souris pour déterminer si le problème vient du périphérique."
+Aucun son ne sort des haut-parleurs,Ordinateur,moyen,Vérifier le volume et l'absence du mode muet. Sélectionner le bon périphérique de sortie audio. Tester un casque et vérifier le pilote audio.
+Le microphone n'est pas détecté,Ordinateur,moyen,Vérifier la connexion du microphone et les autorisations de confidentialité. Sélectionner le bon périphérique d'entrée dans les paramètres audio. Tester avec une autre application.
+La webcam ne fonctionne pas,Ordinateur,moyen,Vérifier que la webcam n'est pas désactivée physiquement. Contrôler les autorisations de caméra et le pilote. Fermer les applications susceptibles d'utiliser déjà la webcam.
+Le disque dur est presque plein,Ordinateur,moyen,Consulter l'espace disponible dans les paramètres de stockage. Utiliser l'outil de nettoyage du système. Identifier les fichiers volumineux et demander conseil avant de supprimer des données professionnelles.
+L'ordinateur chauffe anormalement,Ordinateur,élevé,Vérifier que les grilles de ventilation ne sont pas obstruées. Placer le poste sur une surface adaptée. Arrêter l'utilisation en cas de surchauffe persistante et contacter la maintenance.
+Le ventilateur fait un bruit excessif,Ordinateur,élevé,Vérifier que les entrées d'air sont dégagées. Noter si le bruit apparaît au démarrage ou pendant une forte activité. Faire contrôler le ventilateur par un technicien.
+Un port USB ne reconnaît aucun périphérique,Ordinateur,moyen,"Tester le périphérique sur un autre port. Vérifier le Gestionnaire de périphériques et redémarrer le poste. Si plusieurs ports sont concernés, demander un diagnostic matériel."
+L'écran clignote régulièrement,Ordinateur,élevé,Vérifier le câble vidéo et la fréquence de rafraîchissement. Tester un autre écran si possible. Mettre à jour le pilote graphique depuis une source officielle.
+La résolution de l'écran est incorrecte,Ordinateur,faible,Ouvrir les paramètres d'affichage et sélectionner la résolution recommandée. Vérifier le modèle de l'écran et le pilote graphique.
+La batterie de l'ordinateur portable ne se charge plus,Ordinateur,élevé,"Vérifier le chargeur et la prise électrique. Tester un adaptateur compatible connu comme fonctionnel. Si la batterie gonfle ou chauffe anormalement, arrêter immédiatement l'utilisation et prévenir la maintenance."
+Le pavé tactile ne répond plus,Ordinateur,moyen,Vérifier qu'il n'a pas été désactivé par une touche de fonction. Contrôler les paramètres du pavé tactile et son pilote. Tester avec une souris externe.
+L'ordinateur affiche un message de mémoire insuffisante,Ordinateur,moyen,Fermer les applications non indispensables. Vérifier la consommation mémoire dans le Gestionnaire des tâches. Redémarrer le poste et transmettre les besoins de mémoire au support.
+Le démarrage de Windows est très long,Ordinateur,moyen,Identifier les applications lancées au démarrage. Vérifier l'espace disque et l'état des mises à jour. Effectuer un contrôle du système avec les outils autorisés.
+Le lecteur de clé USB n'apparaît pas,Ordinateur,moyen,"Tester la clé sur un autre port et un autre poste autorisé. Vérifier la Gestion des disques sans formater le support. Si des données sont importantes, contacter le support avant toute opération."
+L'ordinateur affiche une date et une heure incorrectes,Ordinateur,moyen,"Vérifier le fuseau horaire et activer la synchronisation automatique si autorisée. Si l'heure se dérègle à chaque arrêt, demander un contrôle de la pile interne."
+Le pavé numérique du clavier ne fonctionne pas,Ordinateur,faible,Vérifier la touche Verr Num. Tester le pavé numérique dans une autre application. Contrôler les paramètres d'accessibilité du clavier.
+Le deuxième écran n'est pas détecté,Ordinateur,moyen,Vérifier le câble vidéo et la source sélectionnée sur l'écran. Utiliser la fonction de détection des écrans dans les paramètres d'affichage. Tester un autre port si disponible.
+L'ordinateur affiche un message de batterie faible en permanence,Ordinateur,moyen,Vérifier l'état de la batterie et le chargeur. Consulter le rapport de batterie du système. Faire contrôler la batterie si l'autonomie est devenue anormalement faible.
+Le système devient instable après une mise à jour,Ordinateur,élevé,Noter la mise à jour récemment installée et les symptômes. Redémarrer le poste si cela est possible. Demander au support d'examiner les pilotes et les journaux avant toute restauration.
+Un périphérique externe provoque le blocage du poste,Ordinateur,élevé,Déconnecter le périphérique si cela peut être fait sans risque. Redémarrer le poste et tester le périphérique sur un autre ordinateur autorisé. Vérifier le pilote correspondant.
+L'ordinateur affiche un message de disque non détecté,Ordinateur,critique,Éviter les redémarrages répétés et toute opération de formatage. Noter le message affiché et contacter immédiatement la maintenance afin de préserver les données.
+Une application se ferme de manière inattendue,Logiciel,moyen,"Noter le nom de l'application et le message d'erreur. Redémarrer l'application et vérifier les mises à jour disponibles. Si le problème persiste, transmettre les informations au support applicatif."
+L'installation d'un logiciel échoue,Logiciel,moyen,Vérifier que le logiciel est compatible avec le système. Contrôler l'espace disque et les droits d'installation. Utiliser uniquement le programme d'installation provenant de la source officielle.
+Un fichier ne s'ouvre pas,Logiciel,moyen,Vérifier l'extension du fichier et installer une application compatible approuvée. Essayer une copie du fichier si elle existe. Ne pas télécharger de convertisseur provenant d'un site non fiable.
+Un message indique qu'une bibliothèque DLL est manquante,Logiciel,moyen,Noter le nom exact de la bibliothèque et de l'application concernée. Réparer ou réinstaller l'application depuis sa source officielle. Installer les composants redistribuables uniquement depuis le site de l'éditeur.
+La mise à jour du système reste bloquée,Logiciel,élevé,Noter le code d'erreur et la durée du blocage. Vérifier la connexion réseau et l'espace disque. Utiliser l'utilitaire officiel de résolution des problèmes ou contacter le support.
+L'utilisateur ne parvient pas à ouvrir sa session,Logiciel,critique,"Vérifier le nom du compte, la disposition du clavier et l'état du verrouillage des majuscules. Utiliser la procédure officielle de récupération du compte. Ne jamais demander ni partager le mot de passe."
+Le mot de passe du compte a été oublié,Logiciel,moyen,Utiliser la procédure officielle de réinitialisation du compte. Vérifier l'identité de l'utilisateur selon les règles de l'établissement. Contacter l'administrateur si le compte est professionnel.
+Un logiciel affiche un message de licence expirée,Logiciel,moyen,Noter le nom du logiciel et le message affiché. Vérifier la validité de la licence auprès du service responsable. Ne pas utiliser de clé non autorisée ni de logiciel de contournement.
+Le navigateur Internet ne répond plus,Logiciel,moyen,Fermer les onglets non indispensables et redémarrer le navigateur. Vérifier les mises à jour et désactiver les extensions non nécessaires après validation du support.
+Le navigateur affiche des fenêtres publicitaires inhabituelles,Logiciel,élevé,Ne pas cliquer sur les fenêtres suspectes. Fermer le navigateur et signaler le comportement au support. Effectuer une analyse de sécurité avec l'outil approuvé par l'établissement.
+Un document bureautique ne peut pas être modifié,Logiciel,moyen,Vérifier si le document est en lecture seule ou protégé. Contrôler les droits d'accès au fichier. Enregistrer une copie uniquement si les règles de gestion documentaire l'autorisent.
+Le logiciel de messagerie ne synchronise plus les messages,Logiciel,élevé,Vérifier la connexion réseau et l'état du compte. Contrôler les paramètres de synchronisation sans modifier les paramètres du serveur. Tester l'accès au service web et contacter le support.
+L'application professionnelle affiche une erreur de connexion,Logiciel,élevé,Noter le texte exact de l'erreur et l'heure de survenue. Vérifier l'accès au réseau et au serveur applicatif. Informer le support responsable de l'application.
+Un logiciel demande des droits administrateur,Logiciel,moyen,Vérifier que l'installation ou l'opération est autorisée. Contacter le service informatique pour une intervention avec les privilèges appropriés. Ne pas chercher à contourner les restrictions.
+Un fichier PDF ne s'affiche pas correctement,Logiciel,faible,Mettre à jour le lecteur PDF approuvé. Télécharger à nouveau le fichier depuis sa source officielle si nécessaire. Tester avec un autre document pour isoler le problème.
+Le logiciel antivirus signale une menace,Logiciel,critique,Ne pas ouvrir le fichier signalé. Isoler le poste du réseau selon la procédure de sécurité de l'établissement et prévenir immédiatement le responsable informatique. Conserver le message d'alerte pour analyse.
+Un fichier a disparu après une manipulation,Logiciel,élevé,Vérifier la corbeille et l'historique des versions si disponibles. Éviter d'enregistrer de nouvelles données sur le support concerné. Contacter le support pour une récupération contrôlée.
+L'application est incompatible avec le système,Logiciel,moyen,Relever la version du système et celle de l'application. Vérifier la matrice de compatibilité de l'éditeur. Demander une version validée au service informatique.
+Le logiciel affiche un écran blanc au lancement,Logiciel,moyen,"Fermer complètement l'application puis la relancer. Vérifier les mises à jour et les journaux d'erreur. Si le problème persiste, transmettre une capture d'écran au support."
+Une fenêtre indique que le profil utilisateur est temporaire,Logiciel,élevé,Éviter de stocker des fichiers importants dans la session temporaire. Redémarrer une seule fois si la procédure le permet et contacter l'administrateur pour vérifier le profil utilisateur.
+Le logiciel de visioconférence ne détecte pas la caméra,Logiciel,moyen,Vérifier les autorisations de caméra du système. Fermer les autres applications utilisant la caméra. Sélectionner le bon périphérique dans les paramètres du logiciel.
+Le logiciel de visioconférence ne détecte pas le microphone,Logiciel,moyen,Vérifier les autorisations du microphone et le périphérique d'entrée sélectionné. Tester le microphone dans les paramètres du système. Redémarrer l'application.
+L'application affiche un message de données corrompues,Logiciel,critique,Ne pas écraser le fichier ou la base de données concernée. Noter le message exact et prévenir immédiatement le support applicatif. Restaurer une sauvegarde uniquement selon la procédure autorisée.
+L'impression depuis une application échoue alors que l'imprimante fonctionne,Logiciel,moyen,Tester l'impression depuis une autre application. Vérifier les paramètres d'impression du logiciel et le format du document. Mettre à jour l'application si une version approuvée est disponible.
+Un logiciel ne parvient pas à enregistrer les modifications,Logiciel,élevé,Vérifier les droits d'écriture et l'espace disponible. Essayer un emplacement autorisé différent. Ne pas fermer le document avant d'avoir tenté de préserver une copie de récupération.
+Le logiciel demande une mise à jour à chaque démarrage,Logiciel,moyen,Vérifier si la mise à jour s'est terminée correctement. Consulter la version installée et le journal de mise à jour. Contacter le support si la notification revient systématiquement.
+Une application professionnelle est inaccessible pour plusieurs utilisateurs,Logiciel,critique,"Vérifier si l'incident concerne plusieurs comptes ou postes. Noter l'heure, le service et le message d'erreur. Alerter immédiatement l'équipe responsable de l'application."
+Le fichier téléchargé est bloqué par le système de sécurité,Logiciel,élevé,Ne pas désactiver les protections de sécurité. Vérifier l'origine et l'intégrité du fichier avec le service informatique. Utiliser uniquement les sources de téléchargement autorisées.
+Le logiciel fonctionne très lentement,Logiciel,moyen,Fermer les fonctions et documents non indispensables. Vérifier les ressources système et la disponibilité du serveur associé. Noter les opérations qui ralentissent l'application.
+Une erreur apparaît lors de l'ouverture d'une session applicative,Logiciel,élevé,Vérifier la connexion et l'état du compte. Noter le code d'erreur sans communiquer d'informations confidentielles. Demander au support applicatif de vérifier les droits et les journaux.
